@@ -1,10 +1,10 @@
 import { testimonials } from "../lib/utils/data";
-import { AnimatedTestimonials } from "../ui/testimonials/testimonial-carousel";
+import { InfiniteMovingCards } from "../ui/testimonials/testimonial-cards";
 
 export default function TestimonialsPage() {
   return (
     <>
-      <AnimatedTestimonials testimonials={testimonials} />
+      <InfiniteMovingCards items={testimonials} />
     </>
   );
 }
