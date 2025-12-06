@@ -1,5 +1,3 @@
-import { Testimonial } from "ui/app/ui/testimonials/testimonial-carousel";
-
 export const navLinks = [
   {
     id: 1,
@@ -36,67 +34,64 @@ export const navLinks = [
 export const products = [
   {
     title: "AI-Powered Threat Detection",
-    link: "/products/ai-threat-detection",
+    link: "#features",
     thumbnail: "/ai_threat.png",
   },
   {
     title: "Dark Web Scanning",
-    link: "/dark-web-scanning",
+    link: "#features",
     thumbnail: "/darkweb.png",
   },
   {
     title: "Real-Time Alerts & Network Monitoring",
-    link: "/network-monitoring",
+    link: "#features",
     thumbnail: "/realtime_alerts.png",
   },
   {
     title: "Satellite-Aided Surveillance",
-    link: "/satellite-surveillance",
+    link: "#features",
     thumbnail: "/satelite.png",
   },
   {
     title: "Deepfake Detection & Prevention",
-    link: "/deepfake-detection",
+    link: "#features",
     thumbnail: "/deepfake.png",
   },
   {
     title: "Phishing Link Identification",
-    link: "/phishing-identification",
+    link: "#features",
     thumbnail: "/phishing_link.png",
   },
   {
     title: "Digital Forensics & Investigation",
-    link: "/digital-forensics",
+    link: "#features",
     thumbnail: "/digital_forensics.png",
   },
   {
     title: "Secure Cloud Dashboard",
-    link: "/cloud-dashboard",
+    link: "#features",
     thumbnail: "/secure_cloud.png",
   },
 ];
 
-export const testimonials: Testimonial[] = [
+export const testimonials = [
   {
     quote:
       "DeepSecure360 transformed our security posture. Their AI-driven threat detection identified vulnerabilities we didn't even know existed.",
     name: "Muhammad Sani",
-    designation: "CTO, TechSecure Inc.",
-    src: "/img_test.png",
+    title: "CTO, TechSecure Inc.",
   },
   {
     quote:
       "The satellite-aided surveillance feature has been invaluable for our national infrastructure protection program. Highly recommended!",
     name: "Sarah Ahmed",
-    designation: "Security Director, GovSec",
-    src: "/female.png",
+    title: "Security Director, GovSec",
   },
   {
     quote:
       "Their deepfake detection technology saved us from a potentially disastrous social engineering attack. The system works flawlessly.",
     name: "Michael Ameh",
-    designation: "CEO, Global Finance Group",
-    src: "/male.png",
+    title: "CEO, Global Finance Group",
   },
 ];
 

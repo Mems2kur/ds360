@@ -1,5 +1,3 @@
-import { StickyScroll } from "./sticky-scroll";
-
 import {
   IconShieldLock,
   IconChartHistogram,
@@ -7,15 +5,18 @@ import {
   IconBellRinging,
   IconLayoutDashboard,
 } from "@tabler/icons-react";
+import Link from "next/link";
 
-const content = [
+export const content = [
   {
     title: "AI-Powered Threat Detection",
     description:
       "Advanced machine learning for real-time security analysis. Detect and prevent cyber threats with intelligent algorithms that adapt to evolving attack patterns.",
     content: (
       <div className="flex flex-col items-center justify-center h-full w-full gap-3 bg-[radial-gradient(circle_at_center,rgba(14,165,233,0.15),rgba(0,0,0,1))] text-cyan-400">
-        <IconShieldLock size={48} stroke={1.5} />
+        <Link href={"/ai-features"}>
+          <IconShieldLock size={48} stroke={1.5} />
+        </Link>
         <span className="text-white font-semibold">AI Threat Detection</span>
       </div>
     ),
@@ -65,11 +66,3 @@ const content = [
     ),
   },
 ];
-
-export function StickyScrollRevealDemo() {
-  return (
-    <div id="founders" className="w-full py-4">
-      <StickyScroll content={content} />
-    </div>
-  );
-}

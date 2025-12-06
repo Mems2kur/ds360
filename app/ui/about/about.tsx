@@ -11,6 +11,7 @@ import {
   IconMail,
   IconBrandLinkedin,
 } from "@tabler/icons-react";
+import Image from "next/image";
 
 const founderData = {
   name: "Ibrahim Isah Liman",
@@ -139,7 +140,12 @@ export default function AboutSection() {
         <div className="flex flex-col md:flex-row items-center gap-10">
           {/* Founder Image */}
           <div className="relative w-48 h-48 rounded-full overflow-hidden ring-4 ring-blue-500/30 shadow-[0_0_30px_-5px_rgba(0,128,255,0.4)] flex items-center justify-center bg-gradient-to-br from-gray-800 to-black">
-            <span className="text-white text-sm">Image Placeholder</span>
+            <Image
+              src={"/khalil.jpg"}
+              alt="founders pic"
+              fill
+              objectFit="cover"
+            />
           </div>
 
           {/* Founder Info */}
