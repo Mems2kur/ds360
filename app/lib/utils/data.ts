@@ -2,31 +2,31 @@ export const navLinks = [
   {
     id: 1,
     name: "About",
-    href: "#about",
+    href: "/#about",
     label: "About",
   },
   {
     id: 2,
     name: "Features",
-    href: "#features",
+    href: "/#features",
     label: "Features",
   },
   {
     id: 3,
     name: "Contact",
-    href: "#contact",
+    href: "/#contact",
     label: "Contact",
   },
   {
     id: 4,
     name: "Founder",
-    href: "#founder",
+    href: "/#founder",
     label: "Founder",
   },
   {
     id: 6,
     name: "Testimonials",
-    href: "#testimonials",
+    href: "/#testimonials",
     label: "Testimonials",
   },
 ];
