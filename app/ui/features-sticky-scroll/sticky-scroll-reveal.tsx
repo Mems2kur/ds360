@@ -13,7 +13,7 @@ export function StickyScrollRevealDemo() {
       {/* 🔹 Try Demo Section */}
       <div className="mt-5 mb-20 text-center px-6">
         <Link
-          href="/ai-features"
+          href="/Demo"
           className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-lg shadow-lg shadow-blue-600/20 transition-all duration-300 hover:scale-105"
         >
           Try Demo
