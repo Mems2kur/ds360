@@ -56,7 +56,7 @@ export const HeroParallax = ({
   return (
     <div
       ref={ref}
-      className="h-[300vh] py-40 overflow-hidden  antialiased relative flex flex-col self-auto [perspective:1000px] [transform-style:preserve-3d]"
+      className="h-[220vh] md:h-[300vh] py-20 md:py-40  overflow-hidden  antialiased relative flex flex-col self-auto [perspective:1000px] [transform-style:preserve-3d]"
     >
       <Header />
       <motion.div
@@ -99,14 +99,15 @@ export const HeroParallax = ({
     </div>
   );
 };
-
+// z-10 absolute md:bottom-[-90] bottom-[-120]
+// z-10 absolute
 export const Header = () => {
   return (
     <div className="max-w-7xl relative mx-auto py-20 md:py-40 px-4 w-full  left-0 top-0">
-      <h1 className="text-2xl md:text-7xl font-bold dark:text-white">
+      <h1 className="text-2xl md:text-7xl  font-bold text-white">
         Intelligent Security for a Borderless World
       </h1>
-      <p className="max-w-2xl text-base md:text-xl mt-8 dark:text-neutral-200">
+      <p className="max-w-2xl   text-base md:text-xl mt-8 text-neutral-200">
         DeepSecure360 is an AI-powered cybersecurity platform protecting
         critical infrastructures across the globe with cutting-edge technology
         and proactive defense mechanisms.
